@@ -1,207 +1,213 @@
-# Human Life Agent Training
+# HLAT™ Open Ecosystem & Licensing
 
-**|　[English](#-english)　|　[简体中文](#-简体中文)　|**
+**|[ English](#-english) |[ 简体中文](#-简体中文) |**
 
 ---
 
 ## 🌐 English
 
-## Human Life Agent Training (HLAT™)
+## HLAT™ Open Ecosystem & Licensing
 
-**—— From Instinct to Intelligence, From Blindness to Wisdom**
+**—— From Open Code to Open Knowledge, Building the Human Life Intelligence Infrastructure Together**
 
-HLAT™ is a systematic **Human Intelligence Upgrade & Life Training System** built for the AI era.
+HLAT™ aims to build a human intelligence infrastructure for the future.
 
-It explores how humans can upgrade from an instinct-driven biological operating system into an intelligence-driven life agent, through:
+We believe the evolution of human knowledge, intelligence training methodologies, and technological tools requires global collaboration and continuous innovation.
 
-- Scientific methodology
-- Engineering principles
-- Artificial intelligence
-- Systematic life training
+Therefore, HLAT™ adopts a **Progressive Open Ecosystem Model**:
 
-Our mission is to build the training infrastructure for human life agents.
+- Software will be progressively open sourced
+- Knowledge will be continuously shared
+- Methodologies will be open for research
+- Communities will co-create the ecosystem
 
----
-
-## Why HLAT?
-
-## The AI Era Requires a Life Agent Upgrade
-
-Artificial intelligence is rapidly expanding machine intelligence.
-
-However, human beings still largely operate through an inherited biological operating system shaped by:
-
-- Evolutionary instincts
-- Emotional reactions
-- Habitual patterns
-- Unconscious programming
-
-This creates a fundamental challenge:
-
-> How can humans upgrade their own life systems while AI continues to evolve?
-
-HLAT explores a new paradigm:
-
-**Train the Life Agent. Upgrade the Human Operating System.**
+> Open does not simply mean unrestricted copying. It means building a sustainable ecosystem based on respect, contribution, quality, and shared development.
 
 ---
 
-## From Instinct OS to Intelligence OS
+## Layered Open Model
 
-Human beings can be viewed as complex adaptive intelligence systems.
+HLAT™ applies different licensing approaches to different types of assets.
 
-### Instinct OS
+| Asset Type | License | Permitted Use |
+| --- | --- | --- |
+| **Software & Technology** | Apache 2.0 / MIT | Use, modify, distribute, commercial |
+| **Knowledge & Content** | CC BY-SA 4.0 | Learn, share, modify, derive |
+| **Research & Scientific** | CC BY 4.0 | Cite, analyze, research, reuse |
+| **Methodologies & Frameworks** | Open research / authorization | Academic & non-commercial use |
 
-The biological operating system developed through evolution:
-
-- Survival mechanisms
-- Automatic reactions
-- Emotional patterns
-- Conditioned behaviors
-- Habitual decision-making
-
-↓
-
-### Intelligence OS
-
-An upgraded life agent operating system:
-
-- Self-awareness
-- Cognitive flexibility
-- Emotional intelligence
-- Systems thinking
-- Creative intelligence
-- Wisdom-based decisions
+The specific license is defined in each repository's LICENSE file.
 
 ---
 
-## Training Framework
+### 💻 Software & Technology
 
-HLAT is built on four pillars:
+Includes: source code, developer tools, AI Agent frameworks, data processing tools, infrastructure components.
 
-| Pillar | Focus |
-| --- | --- |
-| **Origin** | Life OS, Mindfulness 2.0, Modern Zen, Engineering Psychology, Vision |
-| **Methodology** | Scientific Methodology, Systematization & Engineering, Lifestyle Training, Research Directions |
-| **Training** | Right Awakening, Mindfulness Training, Mindfulness Therapy, Training Camp |
-| **Research** | Overview, Goals, Projects |
+- **License:** Apache License 2.0 / MIT License
+- **Permitted:** use, modification, distribution, commercial application
 
 ---
 
-## Key Themes
+### 📚 Knowledge & Content
 
-- **Life OS** — Operating system for human life
-- **Mindfulness 2.0** — Engineering-level mindfulness practice
-- **Modern Zen** — Zen adapted for the modern world
-- **Engineering Psychology** — Psychology built on engineering principles
-- **Scientific Methodology** — Rigorous, verifiable self-training
+Includes: Life Manual, HLAT™ Knowledge Base, public educational materials, research documentation.
+
+- **License:** Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)
+- **Requirements:** attribution required; derivative works must remain under the same license
 
 ---
 
-## Links
+### 🔬 Research & Scientific Materials
 
-- Website: <https://hla.training>
-- Training Camp: <https://hla.training/training>
-- Subscribe: <https://hla.training/subscribe>
+Includes: experimental data, research reports, scientific validation materials.
+
+- **License:** Creative Commons Attribution 4.0 (CC BY 4.0)
+- **Requirements:** proper attribution; scientific integrity maintained
+
+---
+
+### 🧮d Methodologies & Frameworks
+
+Includes: HLAT™ conceptual framework, the four-dimensional methodology (Scientificization · Engineering · Lifestyle integration · Systemization), and the RA (Right Awakening) training framework.
+
+- **Encouraged:** academic research, non-commercial education, community discussion
+- **Commercial applications, certified training programs, and derivative services** should follow HLAT™ authorization policies
+
+---
+
+## Trademark & Brand Protection
+
+The following are protected HLAT™ ecosystem identities:
+
+- **HLAT™**
+- **RA™** (Right Awakening)
+- **Right Awakening Training™**
+- **Life Manual™**
+
+> Open content does not grant permission to use HLAT™ branding.
+
+Unauthorized use includes: impersonating official HLAT™ identity, creating misleading affiliation, or commercial use without authorization.
+
+---
+
+## Contribution & Collaboration
+
+HLAT™ welcomes contributions from developers, researchers, and practitioners worldwide.
+
+Contribution areas include: code, knowledge improvement, scientific research, case studies, and method validation.
+
+All contributions should respect evidence and accuracy, follow open collaboration principles, and maintain knowledge quality.
+
+---
+
+## Disclaimer
+
+HLAT™ materials are provided for education, research, and personal exploration.
+
+They do **not** constitute medical diagnosis, medical treatment advice, or a replacement for professional healthcare services. Users should apply the information responsibly according to their own circumstances.
 
 ---
 
 ## 🌏 简体中文
 
-## 人类生命智能体训练系统（HLAT™）
+## HLAT™开放生态与版权协议
 
-**—— 从本能到智能的生命炉炼，从无明到智慧的生命升级**
+**—— 从开放代码到开放知识，共同构建人类生命智能基础设施**
 
-HLAT™ 是为 AI 时代构建的系统化 **人类智能升级与生命训练系统**。
+HLAT™ 致力于构建面向未来的人类生命智能基础设施。
 
-它探索人类如何从本能驱动的生物操作系统，升级为智能驱动的生命智能体，路径包括：
+我们相信，人类生命知识、智能训练方法与技术工具的发展，需要全球范围内的开放协作与持续创新。
 
-- 科学方法论
-- 工程化原理
-- 人工智能
-- 系统化生命训练
+因此，HLAT™ 采用**逐进式开放生态模式**：
 
-我们的使命：构建人类生命智能体的训练基础设施。
+- 软件逐步开源
+- 知识持续开放
+- 方法体系开放研究
+- 社区共同建设
 
----
-
-## 为什么需要 HLAT？
-
-## AI 时代要求生命智能体升级
-
-人工智能正在快速扩展机器智能。
-
-然而，人类仍然主要运行在一套继承而来的生物操作系统之上，其特征为：
-
-- 进化本能
-- 情绪反应
-- 习惯模式
-- 无意识编程
-
-这构成了一个根本挑战：
-
-> 在 AI 持续进化的同时，人类如何升级自身的生命系统？
-
-HLAT 探索一种新范式：
-
-**训练生命智能体。升级人类操作系统。**
+> 开放不是简单复制，而是在尊重贡献者、维护质量与保障生态持续发展的基础上，共同推动人类生命智能的发展。
 
 ---
 
-## 从本能 OS 到智能 OS
+## 分层开放模型
 
-人类可以被视为复杂的自适应智能系统。
+HLAT™ 根据不同类型资产采用不同开放方式。
 
-### 本能 OS
+| 资产类型 | 许可协议 | 允许范围 |
+| --- | --- | --- |
+| **软件与技术** | Apache 2.0 / MIT | 使用、修改、分发、商业应用 |
+| **知识与内容** | CC BY-SA 4.0 | 学习、分享、修改、再创作 |
+| **研究与科学资料** | CC BY 4.0 | 引用、分析、研究、再利用 |
+| **方法体系与框架** | 开放研究 / 授权使用 | 学术研究与非商业传播 |
 
-进化而来的生物操作系统：
-
-- 生存机制
-- 自动反应
-- 情绪模式
-- 条件行为
-- 习惯性决策
-
-↓
-
-### 智能 OS
-
-升级后的生命智能体操作系统：
-
-- 自我洞察
-- 认知灵活性
-- 情绪智能
-- 系统思维
-- 创造智能
-- 基于智慧的决策
+具体许可方式以对应代码仓库中的 LICENSE 文件为准。
 
 ---
 
-## 训练框架
+### 💻 软件与技术
 
-HLAT 建立在四大支柱之上：
+包括：源代码、开发工具、AI Agent 框架、数据处理工具、基础设施组件。
 
-| 支柱 | 内容 |
-| --- | --- |
-| **缘起** | 生命 OS、正念 2.0、禅法现代化、工程化心理学、项目视景 |
-| **方法论** | 科学方法论、系统化与工程化、生活化训练、科研方向 |
-| **训练** | 正觉、正念训练、正念疗法、破蚕训练营 |
-| **科研** | 概述、目标、项目 |
+- **许可：** Apache License 2.0 / MIT License
+- **允许：** 使用、修改、分发、商业应用
 
 ---
 
-## 核心理念
+### 📚 知识与内容
 
-- **生命 OS** —— 人类生命的操作系统
-- **正念 2.0** —— 工程化级别的正念练习
-- **禅法现代化** —— 适配现代社会的禅法
-- **工程化心理学** —— 基于工程原理的心理学
-- **科学方法论** —— 严谨、可验证的自我训练
+包括：《生命使用手册》、HLAT™ 知识库、公开研究资料、教育性内容。
+
+- **许可：** Creative Commons Attribution-ShareAlike 4.0（CC BY-SA 4.0）
+- **要求：** 保留原作者署名；衍生作品采用相同开放协议
 
 ---
 
-## 链接
+### 🔬 研究与科学资料
 
-- 官网：<https://hla.training/zh/>
-- 训练营：<https://hla.training/zh/training>
-- 订阅：<https://hla.training/zh/subscribe>
+包括：实验数据、研究报告、科学验证资料。
+
+- **许可：** Creative Commons Attribution 4.0（CC BY 4.0）
+- **要求：** 标注来源；尊重研究完整性
+
+---
+
+### 🧮d 方法体系与框架
+
+包括：HLAT™ 理论框架、四化方法论（科学化 · 工程化 · 生活化 · 系统化）、RA（Right Awakening）训练框架。
+
+- **鼓励：** 学术研究、非商业教育、社群讨论
+- **商业应用、认证培训及衍生服务**需遵循 HLAT™ 相关授权规则
+
+---
+
+## 商标与品牌保护
+
+以下名称属于 HLAT™ 生态品牌资产：
+
+- **HLAT™**
+- **RA™**（Right Awakening）
+- **正觉训练™**
+- **Life Manual™**（生命使用手册）
+
+> 开放内容不代表开放品牌使用权。
+
+未经授权，不得冒用 HLAT™ 官方身份、创建误导性的官方关联，或使用品牌进行未经许可的商业活动。
+
+---
+
+## 贡献与共建
+
+HLAT™ 欢迎全球开发者、研究者和实践者参与生态建设。
+
+贡献形式包括：代码贡献、内容完善、科学研究、案例分享、方法验证。
+
+所有贡献应尊重事实、遵循开放原则、保持知识质量。
+
+---
+
+## 免责声明
+
+HLAT™ 内容用于教育、研究与自我探索。
+
+不构成医疗诊断、医疗治疗建议，或任何形式的替代性医疗服务。用户应根据自身情况合理使用相关内容。
