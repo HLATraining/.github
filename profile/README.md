@@ -1,6 +1,6 @@
-# HLAT™ Open Ecosystem & Licensing
+# HLAT Open Ecosystem & Licensing
 
-**|[ English](#-english) |[ 简体中文](#-简体中文) |**
+**|　[English](#-english)　|　[简体中文](#-简体中文)　|**
 
 ---
 
@@ -67,7 +67,7 @@ Includes: experimental data, research reports, scientific validation materials.
 
 ---
 
-### 🧮d Methodologies & Frameworks
+### 🧭 Methodologies & Frameworks
 
 Includes: HLAT™ conceptual framework, the four-dimensional methodology (Scientificization · Engineering · Lifestyle integration · Systemization), and the RA (Right Awakening) training framework.
 
@@ -119,7 +119,7 @@ HLAT™ 致力于构建面向未来的人类生命智能基础设施。
 
 我们相信，人类生命知识、智能训练方法与技术工具的发展，需要全球范围内的开放协作与持续创新。
 
-因此，HLAT™ 采用**逐进式开放生态模式**：
+因此，HLAT™ 采用**渐进式开放生态模式**：
 
 - 软件逐步开源
 - 知识持续开放
@@ -172,7 +172,7 @@ HLAT™ 根据不同类型资产采用不同开放方式。
 
 ---
 
-### 🧮d 方法体系与框架
+### 🧭 方法体系与框架
 
 包括：HLAT™ 理论框架、四化方法论（科学化 · 工程化 · 生活化 · 系统化）、RA（Right Awakening）训练框架。
 
